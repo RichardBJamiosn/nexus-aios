@@ -1,0 +1,16 @@
+# Secrets
+.env
+*.env.*
+client_secret*.json
+credentials.json
+
+# Personal state (machine-specific, auto-generated)
+current_state.md
+last_session.md
+today-briefing.md
+macbook_state.json
+partner_status.md
+
+# OS
+.DS_Store
+*.swp
